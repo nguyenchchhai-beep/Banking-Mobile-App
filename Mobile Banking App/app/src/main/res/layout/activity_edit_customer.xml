@@ -1,0 +1,54 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/edtName"
+        android:hint="Tên khách hàng"
+        android:layout_width="match_parent"
+        android:fontFamily="@font/fredoka"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtPhone"
+        android:hint="Số điện thoại"
+        android:inputType="phone"
+        android:fontFamily="@font/fredoka"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtAddress"
+        android:fontFamily="@font/fredoka"
+        android:hint="Địa chỉ"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:fontFamily="@font/fredoka"
+        android:id="@+id/edtJob"
+        android:hint="Công việc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <EditText
+        android:id="@+id/edtPassword"
+        android:layout_width="match_parent"
+        android:fontFamily="@font/fredoka"
+        android:layout_height="wrap_content"
+        android:hint="Mật khẩu mới (bỏ trống nếu không đổi)"
+        android:inputType="textPassword"
+        android:backgroundTint="@color/pink_pastel_bright"
+        />
+
+
+    <Button
+        android:id="@+id/btnSave"
+        android:fontFamily="@font/fredoka"
+        android:text="Lưu"
+        android:backgroundTint="@color/pink_pastel_bright"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

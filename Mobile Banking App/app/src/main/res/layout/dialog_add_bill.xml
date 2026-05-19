@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp"
+    android:orientation="vertical">
+
+    <Spinner
+        android:id="@+id/spinner_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:spinnerMode="dropdown"/>
+
+    <EditText
+        android:id="@+id/edit_amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/fredoka"
+        android:hint="Số tiền"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/edit_date"
+        android:layout_width="match_parent"
+        android:fontFamily="@font/fredoka"
+        android:layout_height="wrap_content"
+        android:hint="Ngày (dd/MM/yyyy)"
+        android:inputType="text" />
+
+    <Button
+        android:backgroundTint="@color/pink_pastel_bright"
+        android:id="@+id/btn_send_bill"
+        android:fontFamily="@font/fredoka"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gửi hóa đơn" />
+
+</LinearLayout>

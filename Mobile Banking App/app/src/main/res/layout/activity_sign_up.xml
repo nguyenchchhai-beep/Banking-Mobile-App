@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Sign.SignUpActivity">
+
+    <ImageView
+        android:id="@+id/icon_bank_sign_up"
+        android:layout_width="101dp"
+        android:layout_height="98dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/icon_bank_whiteback"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"></ImageView>
+
+    <TextView
+        android:id="@+id/app_name_sign_up"
+        android:layout_width="165dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:text="Sign Up"
+        android:textColor="@color/pink_pastel_warm"
+        android:textSize="40dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:gravity="center"
+        android:fontFamily="@font/gustatory_delight_regular"
+        app:layout_constraintTop_toBottomOf="@id/icon_bank_sign_up"></TextView>
+    <LinearLayout
+        android:id="@+id/layout_user_name_sign_up"
+        android:paddingLeft="50dp"
+        android:paddingRight="50dp"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/app_name_sign_up"
+        >
+
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/icon_user"></ImageView>
+
+        <EditText
+            android:id="@+id/edittext_id_name_sign_up"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:fontFamily="@font/fredoka"
+            android:layout_height="wrap_content"
+            android:hint="Name"></EditText>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/layout_user_id_sign_up"
+        android:paddingLeft="50dp"
+        android:paddingRight="50dp"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_user_name_sign_up"
+        >
+
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/icon_number"></ImageView>
+
+        <EditText
+            android:id="@+id/edittext_id_number_sign_up"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:fontFamily="@font/fredoka"
+            android:hint="ID NUMBER"></EditText>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_user_password"
+        android:paddingLeft="50dp"
+        android:paddingRight="50dp"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_user_id_sign_up"
+        >
+
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/icon_lock"></ImageView>
+
+
+
+        <EditText
+            android:id="@+id/edittext_user_password_sign_up"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword"
+            android:gravity="center"
+            android:fontFamily="@font/fredoka"
+            android:hint="PASSWORD"></EditText>
+
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:id="@+id/layout_phone_sign_up"
+        android:paddingLeft="50dp"
+        android:paddingRight="50dp"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_user_password"
+        >
+
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/icon_phone"></ImageView>
+
+
+
+        <EditText
+            android:id="@+id/edittext_phone_sign_up"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/fredoka"
+            android:inputType="numberDecimal"
+            android:gravity="center"
+
+            android:hint="PHONE"></EditText>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/Layout_email_sign_up"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="208dp"
+        android:orientation="horizontal"
+        android:paddingLeft="50dp"
+        android:paddingRight="50dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_user_password">
+
+
+        <ImageView
+            android:layout_width="43dp"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_email"></ImageView>
+
+        <EditText
+            android:id="@+id/edittext_email_sign_up"
+            android:layout_width="match_parent"
+            android:fontFamily="@font/fredoka"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="EMAIL"
+            android:gravity="center"
+            android:inputType="textEmailAddress" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_address_sign_up"
+        android:paddingLeft="50dp"
+        android:paddingRight="50dp"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_phone_sign_up"
+        >
+
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/icon_address"></ImageView>
+
+        <TextView
+            android:id="@+id/signup_address"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:fontFamily="@font/fredoka"
+            android:layout_weight="1"
+            android:onClick="createAddress"
+            android:paddingTop="15dp"
+            android:text="ADDRESS"
+            android:textAlignment="center" />
+
+
+    </LinearLayout>
+
+
+
+
+    <LinearLayout
+        android:id="@+id/layout_profession_sign_up"
+        android:paddingLeft="50dp"
+        android:paddingRight="50dp"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_address_sign_up"
+        >
+
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/icon_profession"></ImageView>
+
+        <Spinner
+            android:id="@+id/jobSpinner"
+            android:layout_width="match_parent"
+            android:fontFamily="@font/fredoka"
+            android:layout_height="match_parent" />
+
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/button_select_image"
+        android:layout_width="137dp"
+        android:layout_height="42dp"
+        android:onClick="pickImage"
+        android:text="CCCD"
+        android:backgroundTint="@color/pink_pastel_light"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:fontFamily="@font/fredoka"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.131"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.824"
+        tools:ignore="MissingConstraints,OnClick" />
+
+    <Button
+        android:id="@+id/button_take_selfie"
+        android:layout_width="137dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/pink_pastel_light"
+        android:onClick="uploadSelfie"
+        android:text="Selfie"
+        android:fontFamily="@font/fredoka"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.131"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/button_select_image" />
+
+    <Button
+        android:id="@+id/button_sign_up"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/pink_pastel_bright"
+        android:onClick="signUp"
+        android:text="SIGN UP"
+        android:fontFamily="@font/fredoka"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Layout_email_sign_up"
+        app:layout_constraintVertical_bias="1.0"></Button>
+
+    <ImageView
+        android:id="@+id/cccd_preview"
+        android:layout_width="167dp"
+        android:layout_height="84dp"
+        android:background="@drawable/border"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.934"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.896" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
